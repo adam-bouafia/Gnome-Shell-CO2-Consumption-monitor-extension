@@ -1,6 +1,8 @@
  
 # CO2 Consumption Monitor — GNOME Shell Extension
 
+**Read online:** [adam-bouafia.github.io/Gnome-Shell-CO2-Consumption-monitor-extension](https://adam-bouafia.github.io/Gnome-Shell-CO2-Consumption-monitor-extension/)
+
 A modern GNOME Shell extension that estimates real-time CO2 emissions from your computer usage using a lightweight, pure GJS (JavaScript) estimator. It displays a live indicator in the top panel and a popup with details—no Python or external daemons required.
 
 ## Features
